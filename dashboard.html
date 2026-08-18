@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - School Management</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>📚 SchoolMS</h2>
+            </div>
+
+            <nav class="menu">
+                <ul>
+                    <li class="active"><a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+                    <li><a href="pages/students.html"><i class="fas fa-user-graduate"></i> Elèves</a></li>
+                    <li><a href="pages/teachers.html"><i class="fas fa-chalkboard-teacher"></i> Professeurs</a></li>
+                    <li><a href="pages/cycles.html"><i class="fas fa-layer-group"></i> Cycles</a></li>
+                    <li><a href="pages/classes.html"><i class="fas fa-school"></i> Classes</a></li>
+                    <li><a href="pages/subjects.html"><i class="fas fa-book"></i> Matières</a></li>
+                    <li><a href="pages/grades.html"><i class="fas fa-clipboard-list"></i> Notes</a></li>
+                    <li><a href="pages/attendances.html"><i class="fas fa-calendar-check"></i> Présences</a></li>
+                    <li><a href="pages/payments.html"><i class="fas fa-money-bill-wave"></i> Paiements</a></li>
+                    <li><a href="pages/reports.html"><i class="fas fa-chart-pie"></i> Rapports</a></li>
+                    <li><a href="pages/settings.html"><i class="fas fa-cog"></i> Paramètres</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Bienvenue dans le système de gestion scolaire</p>
+                </div>
+
+                <div class="user-info">
+                    <span>Admin</span>
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </header>
+
+            <!-- Stats Cards -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="icon blue">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div>
+                        <h3>1,250</h3>
+                        <p>Elèves</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="icon green">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div>
+                        <h3>85</h3>
+                        <p>Professeurs</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="icon orange">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div>
+                        <h3>18</h3>
+                        <p>Classes</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="icon purple">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div>
+                        <h3>24</h3>
+                        <p>Matières</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Table -->
+            <section class="table-section">
+                <div class="section-header">
+                    <h2>Derniers élèves inscrits</h2>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nom</th>
+                                <th>Classe</th>
+                                <th>Cycle</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>ST001</td>
+                                <td>Jean Pierre</td>
+                                <td>7ème année</td>
+                                <td>Fondamentale 3</td>
+                                <td>10/09/2025</td>
+                            </tr>
+                            <tr>
+                                <td>ST002</td>
+                                <td>Marie Joseph</td>
+                                <td>NS I</td>
+                                <td>Secondaire</td>
+                                <td>10/09/2025</td>
+                            </tr>
+                            <tr>
+                                <td>ST003</td>
+                                <td>David Louis</td>
+                                <td>3ème année</td>
+                                <td>Fondamentale 1</td>
+                                <td>09/09/2025</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

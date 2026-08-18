@@ -1,0 +1,912 @@
+/*==================================================
+    ADD STUDENT PAGE
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#f5f7fb;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+/*==================================================
+    PAGE HEADER
+==================================================*/
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    margin:25px 0;
+
+}
+
+.page-header h2{
+
+    font-size:30px;
+
+    color:#1f2937;
+
+    margin-bottom:5px;
+
+}
+
+.page-header p{
+
+    color:#6b7280;
+
+    font-size:15px;
+
+}
+
+/*==================================================
+    BACK BUTTON
+==================================================*/
+
+.btn-back{
+
+    background:#2563eb;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-back:hover{
+
+    background:#1d4ed8;
+
+}
+
+.btn-back i{
+
+    margin-right:8px;
+
+}
+
+/*==================================================
+    FORM CARD
+==================================================*/
+
+.form-card{
+
+    background:#fff;
+
+    border-radius:16px;
+
+    padding:30px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    margin-bottom:40px;
+
+}
+
+/*==================================================
+    PROGRESS BAR
+==================================================*/
+
+.progress-bar{
+
+    width:100%;
+
+    height:8px;
+
+    background:#e5e7eb;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin-bottom:30px;
+
+}
+
+.progress{
+
+    width:20%;
+
+    height:100%;
+
+    background:#2563eb;
+
+    border-radius:50px;
+
+    transition:.4s;
+
+}
+
+/*==================================================
+    TABS
+==================================================*/
+
+.tabs{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:30px;
+
+}
+
+.tab-btn{
+
+    border:none;
+
+    background:#eef2ff;
+
+    color:#2563eb;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.tab-btn:hover{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+.tab-btn.active{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+/*==================================================
+    TAB CONTENT
+==================================================*/
+
+.tab-content{
+
+    display:none;
+
+    animation:fade .3s ease;
+
+}
+
+.tab-content.active{
+
+    display:block;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(10px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==================================================
+    SECTION TITLES
+==================================================*/
+
+.tab-content h3{
+
+    font-size:24px;
+
+    color:#1f2937;
+
+    margin-bottom:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding-bottom:12px;
+
+    border-bottom:2px solid #e5e7eb;
+
+}
+
+.tab-content h3 i{
+
+    color:#2563eb;
+
+}
+
+
+/*==================================================
+    PHOTO SECTION
+==================================================*/
+
+.photo-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-bottom:30px;
+
+}
+
+.photo-upload{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+#preview-photo{
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #2563eb;
+
+    background:#f3f4f6;
+
+}
+
+.upload-btn{
+
+    background:#2563eb;
+
+    color:#fff;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.upload-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==================================================
+    FORM GRID
+==================================================*/
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.full-width{
+
+    grid-column:1/-1;
+
+}
+
+.form-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#374151;
+
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.form-group textarea{
+
+    resize:vertical;
+
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 8px rgba(37,99,235,.20);
+
+}
+
+/*==================================================
+    FORM NAVIGATION
+==================================================*/
+
+.form-navigation{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:35px;
+
+    padding-top:25px;
+
+    border-top:1px solid #e5e7eb;
+
+}
+
+.btn-next,
+.btn-prev{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.btn-next{
+
+    margin-left:auto;
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+.btn-next:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+.btn-prev{
+
+    background:#6b7280;
+
+    color:#fff;
+
+}
+
+.btn-prev:hover{
+
+    background:#4b5563;
+
+    transform:translateY(-2px);
+
+}
+
+/*==================================================
+    FORM ACTIONS
+==================================================*/
+
+.form-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:15px;
+
+    margin-top:40px;
+
+    padding-top:30px;
+
+    border-top:1px solid #e5e7eb;
+
+    flex-wrap:wrap;
+
+}
+
+.btn-save,
+.btn-reset,
+.btn-cancel{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:13px 24px;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+/* SAVE */
+
+.btn-save{
+
+    border:none;
+
+    background:#16a34a;
+
+    color:#fff;
+
+}
+
+.btn-save:hover{
+
+    background:#15803d;
+
+    transform:translateY(-2px);
+
+}
+
+/* RESET */
+
+.btn-reset{
+
+    border:none;
+
+    background:#f59e0b;
+
+    color:#fff;
+
+}
+
+.btn-reset:hover{
+
+    background:#d97706;
+
+    transform:translateY(-2px);
+
+}
+
+/* CANCEL */
+
+.btn-cancel{
+
+    background:#ef4444;
+
+    color:#fff;
+
+}
+
+.btn-cancel:hover{
+
+    background:#dc2626;
+
+    transform:translateY(-2px);
+
+}
+
+/*==================================================
+    FORM SECTIONS
+==================================================*/
+
+.form-section{
+
+    background:#f9fafb;
+
+    border:1px solid #e5e7eb;
+
+    border-radius:14px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+}
+
+.form-section h4{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:18px;
+
+    color:#1f2937;
+
+    margin-bottom:20px;
+
+    padding-bottom:10px;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.form-section h4 i{
+
+    color:#2563eb;
+
+}
+
+/*==================================================
+    FILE INPUT
+==================================================*/
+
+input[type="file"]{
+
+    width:100%;
+
+    padding:12px;
+
+    border:2px dashed #cbd5e1;
+
+    border-radius:10px;
+
+    background:#f8fafc;
+
+    cursor:pointer;
+
+}
+
+input[type="file"]:hover{
+
+    border-color:#2563eb;
+
+    background:#eef4ff;
+
+}
+
+/*==================================================
+    RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .page-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .form-navigation{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .btn-next,
+    .btn-prev{
+
+        width:100%;
+        justify-content:center;
+
+    }
+
+    .form-actions{
+
+        flex-direction:column;
+
+    }
+
+    .btn-save,
+    .btn-reset,
+    .btn-cancel{
+
+        width:100%;
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .tabs{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .tab-btn{
+
+        justify-content:center;
+
+    }
+
+    .form-card{
+
+        padding:20px;
+
+    }
+
+    .page-header h2{
+
+        font-size:24px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .tabs{
+
+        grid-template-columns:1fr;
+
+    }
+
+    #preview-photo{
+
+        width:120px;
+
+        height:120px;
+
+    }
+
+    .upload-btn{
+
+        width:100%;
+        text-align:center;
+
+    }
+
+}
+
+/*==================================================
+    INPUT ANIMATION
+==================================================*/
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+    transition:all .3s ease;
+
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover{
+
+    border-color:#2563eb;
+
+}
+
+/*==================================================
+    CARD ANIMATION
+==================================================*/
+
+.form-card{
+
+    animation:cardFade .5s ease;
+
+}
+
+@keyframes cardFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==================================================
+    PHOTO EFFECT
+==================================================*/
+
+#preview-photo{
+
+    transition:.3s;
+
+}
+
+#preview-photo:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 10px 30px rgba(37,99,235,.25);
+
+}
+
+/*==================================================
+    TAB EFFECT
+==================================================*/
+
+.tab-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.tab-btn::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:0;
+
+    width:0;
+
+    height:3px;
+
+    background:#fff;
+
+    transition:.3s;
+
+}
+
+.tab-btn.active::after{
+
+    width:100%;
+
+}
+
+/*==================================================
+    FORM TITLE
+==================================================*/
+
+.tab-content h3{
+
+    letter-spacing:.3px;
+
+}
+
+/*==================================================
+    SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2ff;
+
+}

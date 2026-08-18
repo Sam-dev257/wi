@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Ajouter un Professeur - SchoolMS</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="../assets/css/style.css">
+
+    <link rel="stylesheet"
+          href="../assets/css/dashboard.css">
+
+    <link rel="stylesheet"
+          href="../assets/css/responsive.css">
+
+    <link rel="stylesheet"
+          href="../assets/css/add-teacher.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>📚 SchoolMS</h2>
+
+        </div>
+
+        <nav class="menu">
+
+            <ul>
+
+                <li>
+                    <a href="../dashboard.html">
+                        <i class="fas fa-chart-line"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="students.html">
+                        <i class="fas fa-user-graduate"></i>
+                        Élèves
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="teachers.html">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        Professeurs
+                    </a>
+                </li>
+
+                <li>
+                    <a href="cycles.html">
+                        <i class="fas fa-layer-group"></i>
+                        Cycles
+                    </a>
+                </li>
+
+                <li>
+                    <a href="classes.html">
+                        <i class="fas fa-school"></i>
+                        Classes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="subjects.html">
+                        <i class="fas fa-book"></i>
+                        Matières
+                    </a>
+                </li>
+
+                <li>
+                    <a href="grades.html">
+                        <i class="fas fa-clipboard-list"></i>
+                        Notes
+                    </a>
+                </li>
+
+                <li>
+                    <a href="attendances.html">
+                        <i class="fas fa-calendar-check"></i>
+                        Présences
+                    </a>
+                </li>
+
+                <li>
+                    <a href="payments.html">
+                        <i class="fas fa-money-bill-wave"></i>
+                        Paiements
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reports.html">
+                        <i class="fas fa-chart-pie"></i>
+                        Rapports
+                    </a>
+                </li>
+
+                <li>
+                    <a href="settings.html">
+                        <i class="fas fa-cog"></i>
+                        Paramètres
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div>
+
+                <h1>Ajouter un Professeur</h1>
+
+                <p>Créer une nouvelle fiche professeur</p>
+
+            </div>
+
+            <div class="user-info">
+
+                <span>Admin</span>
+
+                <i class="fas fa-user-circle"></i>
+
+            </div>
+
+        </header>
+
+        <!-- Breadcrumb -->
+
+        <nav class="breadcrumb">
+
+            <a href="../dashboard.html">Dashboard</a>
+
+            <span>/</span>
+
+            <a href="teachers.html">Professeurs</a>
+
+            <span>/</span>
+
+            <span>Ajouter un Professeur</span>
+
+        </nav>
+
+        <!-- Page Header -->
+
+        <section class="page-header">
+
+            <div>
+
+                <h2>Nouveau Professeur</h2>
+
+                <p>Complétez toutes les informations ci-dessous.</p>
+
+            </div>
+
+            <a href="teachers.html"
+               class="btn-back">
+
+                <i class="fas fa-arrow-left"></i>
+
+                Retour à la liste
+
+            </a>
+
+        </section>
+
+        <!-- Form Card -->
+
+        <div class="form-card">
+
+            <!-- Progress -->
+
+            <div class="progress-bar">
+
+                <div class="progress"></div>
+
+            </div>
+
+            <!-- Tabs -->
+
+            <div class="tabs">
+
+                <button class="tab-btn active"
+                        data-tab="info">
+
+                    <i class="fas fa-user"></i>
+                    Informations
+
+                </button>
+
+                <button class="tab-btn"
+                        data-tab="professional">
+
+                    <i class="fas fa-briefcase"></i>
+                    Professionnel
+
+                </button>
+
+                <button class="tab-btn"
+                        data-tab="diploma">
+
+                    <i class="fas fa-graduation-cap"></i>
+                    Diplômes
+
+                </button>
+
+                <button class="tab-btn"
+                        data-tab="documents">
+
+                    <i class="fas fa-folder-open"></i>
+                    Documents
+
+                </button>
+
+                <button class="tab-btn"
+                        data-tab="account">
+
+                    <i class="fas fa-lock"></i>
+                    Compte
+
+                </button>
+
+            </div>
+
+            <form class="teacher-form">
+
+                <!-- ================= ONGLET 1 ================= -->
+
+                <div class="tab-content active"
+                     id="info">
+
+                    <h3>
+
+                        <i class="fas fa-user"></i>
+                        Informations Personnelles
+
+                    </h3>
+
+                    <div class="photo-section">
+
+                        <div class="photo-upload">
+
+                            <img src="../assets/images/avatar.png"
+                                 id="preview-photo"
+                                 alt="Photo Professeur">
+
+                            <label for="teacher-photo"
+                                   class="upload-btn">
+
+                                <i class="fas fa-camera"></i>
+                                Choisir une photo
+
+                            </label>
+
+                            <input type="file"
+                                   id="teacher-photo"
+                                   accept="image/*"
+                                   hidden>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label>Nom</label>
+
+                            <input type="text"
+                                   id="nom"
+                                   placeholder="Nom de famille"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>Prénom</label>
+
+                            <input type="text"
+                                   id="prenom"
+                                   placeholder="Prénom"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>Sexe</label>
+
+                            <select required>
+
+                                <option value="">Choisir...</option>
+                                <option>Masculin</option>
+                                <option>Féminin</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>Date de naissance</label>
+
+                            <input type="date"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>Lieu de naissance</label>
+
+                            <input type="text"
+                                   placeholder="Ville">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>Nationalité</label>
+
+                            <input type="text"
+                                   value="Haïtienne">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>Téléphone</label>
+
+                            <input type="tel"
+                                   placeholder="+509"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>Email</label>
+
+                            <input type="email"
+                                   placeholder="nom@email.com">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>CIN</label>
+
+                            <input type="text"
+                                   placeholder="Numéro CIN">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label>NIF</label>
+
+                            <input type="text"
+                                   placeholder="Numéro NIF">
+
+                        </div>
+
+                        <div class="form-group full-width">
+
+                            <label>Adresse</label>
+
+                            <textarea rows="3"
+                                      placeholder="Adresse complète"></textarea>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-navigation">
+
+                        <button type="button"
+                                class="btn-next">
+
+                            Suivant
+
+                            <i class="fas fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- =========================================
+        ONGLET : PROFESSIONNEL
+========================================= -->
+
+<div class="tab-content" id="professional">
+
+    <h3>Informations Professionnelles</h3>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+
+            <label>ID Professeur</label>
+
+            <input type="text"
+                   id="teacher-id"
+                   placeholder="TCH001"
+                   readonly>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Date d'embauche</label>
+
+            <input type="date"
+                   id="hire-date">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Matière principale</label>
+
+            <select id="subject">
+
+                <option value="">Sélectionner</option>
+
+                <option>Mathématiques</option>
+
+                <option>Français</option>
+
+                <option>Créole</option>
+
+                <option>Anglais</option>
+
+                <option>Espagnol</option>
+
+                <option>Physique</option>
+
+                <option>SVT</option>
+
+                <option>Informatique</option>
+
+                <option>Histoire</option>
+
+                <option>Géographie</option>
+
+                <option>Éducation Civique</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Cycle</label>
+
+            <select id="cycle">
+
+                <option value="">Sélectionner</option>
+
+                <option>Préscolaire</option>
+
+                <option>Fondamentale I</option>
+
+                <option>Fondamentale II</option>
+
+                <option>Fondamentale III</option>
+
+                <option>Secondaire</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Classe principale</label>
+
+            <select id="class">
+
+                <option value="">Sélectionner</option>
+
+                <option>1ère année</option>
+
+                <option>2ème année</option>
+
+                <option>3ème année</option>
+
+                <option>4ème année</option>
+
+                <option>5ème année</option>
+
+                <option>6ème année</option>
+
+                <option>7ème AF</option>
+
+                <option>8ème AF</option>
+
+                <option>9ème AF</option>
+
+                <option>NS I</option>
+
+                <option>NS II</option>
+
+                <option>NS III</option>
+
+                <option>NS IV</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Salaire</label>
+
+            <input type="number"
+                   id="salary"
+                   placeholder="Ex : 35000">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Type de contrat</label>
+
+            <select id="contract">
+
+                <option value="">Sélectionner</option>
+
+                <option>Temps plein</option>
+
+                <option>Temps partiel</option>
+
+                <option>Vacation</option>
+
+                <option>Contractuel</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Expérience (années)</label>
+
+            <input type="number"
+                   id="experience"
+                   placeholder="Ex : 5">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Statut</label>
+
+            <select id="status">
+
+                <option>Actif</option>
+
+                <option>En congé</option>
+
+                <option>Suspendu</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>Observations</label>
+
+        <textarea id="observations"
+                  rows="4"
+                  placeholder="Ajouter une remarque..."></textarea>
+
+    </div>
+
+    <div class="form-actions">
+
+        <button type="button"
+                class="btn-prev">
+
+            <i class="fas fa-arrow-left"></i>
+
+            Précédent
+
+        </button>
+
+        <button type="button"
+                class="btn-next">
+
+            Suivant
+
+            <i class="fas fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+        ONGLET : DIPLÔMES
+========================================= -->
+
+<div class="tab-content" id="diplomas">
+
+    <h3>Diplômes et Formations</h3>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+
+            <label>Niveau d'études</label>
+
+            <select id="education-level">
+
+                <option value="">Sélectionner</option>
+
+                <option>Licence</option>
+                <option>Maîtrise</option>
+                <option>Master</option>
+                <option>Doctorat</option>
+                <option>Autre</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Université / Institution</label>
+
+            <input type="text"
+                   id="university"
+                   placeholder="Nom de l'université">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Diplôme obtenu</label>
+
+            <input type="text"
+                   id="diploma"
+                   placeholder="Ex : Licence en Mathématiques">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Année d'obtention</label>
+
+            <input type="number"
+                   id="graduation-year"
+                   placeholder="2023">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Certifications</label>
+
+            <input type="text"
+                   id="certification"
+                   placeholder="Ex : Microsoft Office, Cisco...">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Formation pédagogique</label>
+
+            <input type="text"
+                   id="pedagogical-training"
+                   placeholder="Formation suivie">
+
+        </div>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>Expériences professionnelles</label>
+
+        <textarea id="professional-experience"
+                  rows="5"
+                  placeholder="Décrire les expériences professionnelles..."></textarea>
+
+    </div>
+
+    <div class="form-actions">
+
+        <button type="button"
+                class="btn-prev">
+
+            <i class="fas fa-arrow-left"></i>
+
+            Précédent
+
+        </button>
+
+        <button type="button"
+                class="btn-next">
+
+            Suivant
+
+            <i class="fas fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+        ONGLET : DOCUMENTS
+========================================= -->
+
+<div class="tab-content" id="documents">
+
+    <h3>Documents du Professeur</h3>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+
+            <label>Photo du Professeur</label>
+
+            <input type="file"
+                   id="teacher-photo"
+                   accept="image/*">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Carte d'Identité (CIN)</label>
+
+            <input type="file"
+                   id="cin-file"
+                   accept=".pdf,.jpg,.jpeg,.png">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Numéro d'Identification Fiscale (NIF)</label>
+
+            <input type="file"
+                   id="nif-file"
+                   accept=".pdf,.jpg,.jpeg,.png">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Diplôme</label>
+
+            <input type="file"
+                   id="diploma-file"
+                   accept=".pdf,.jpg,.jpeg,.png">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Curriculum Vitae (CV)</label>
+
+            <input type="file"
+                   id="cv-file"
+                   accept=".pdf,.doc,.docx">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Contrat de Travail</label>
+
+            <input type="file"
+                   id="contract-file"
+                   accept=".pdf,.doc,.docx">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Certificats</label>
+
+            <input type="file"
+                   id="certificate-file"
+                   accept=".pdf,.jpg,.jpeg,.png"
+                   multiple>
+
+        </div>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>Remarques sur les documents</label>
+
+        <textarea id="documents-note"
+                  rows="4"
+                  placeholder="Ajouter une remarque si nécessaire..."></textarea>
+
+    </div>
+
+    <div class="form-actions">
+
+        <button type="button"
+                class="btn-prev">
+
+            <i class="fas fa-arrow-left"></i>
+
+            Précédent
+
+        </button>
+
+        <button type="button"
+                class="btn-next">
+
+            Suivant
+
+            <i class="fas fa-arrow-right"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================================
+        ONGLET : COMPTE
+========================================= -->
+
+<div class="tab-content" id="account">
+
+    <h3>Compte Utilisateur</h3>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+
+            <label>Nom d'utilisateur</label>
+
+            <input type="text"
+                   id="username"
+                   placeholder="Nom d'utilisateur">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Mot de passe</label>
+
+            <input type="password"
+                   id="password"
+                   placeholder="Mot de passe">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Confirmer le mot de passe</label>
+
+            <input type="password"
+                   id="confirm-password"
+                   placeholder="Confirmer le mot de passe">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Rôle</label>
+
+            <select id="role">
+
+                <option>Professeur</option>
+                <option>Professeur Principal</option>
+                <option>Coordinateur</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Statut du compte</label>
+
+            <select id="account-status">
+
+                <option>Actif</option>
+                <option>Désactivé</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <div class="form-actions">
+
+        <button type="button"
+                class="btn-prev">
+
+            <i class="fas fa-arrow-left"></i>
+
+            Précédent
+
+        </button>
+
+        <button type="reset"
+                class="btn-reset">
+
+            Réinitialiser
+
+        </button>
+
+        <button type="submit"
+                class="btn-save">
+
+            <i class="fas fa-save"></i>
+
+            Enregistrer
+
+        </button>
+
+    </div>
+
+</div>
+
+</form>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/add-teacher.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gestion des Professeurs</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="../assets/css/style.css">
+
+    <link rel="stylesheet"
+          href="../assets/css/dashboard.css">
+
+    <link rel="stylesheet"
+          href="../assets/css/teacher.css">
+
+    <link rel="stylesheet"
+          href="../assets/css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>📚 SchoolMS</h2>
+
+        </div>
+
+        <nav class="menu">
+
+            <ul>
+
+                <li>
+
+                    <a href="../dashboard.html">
+
+                        <i class="fas fa-chart-line"></i>
+
+                        Dashboard
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="students.html">
+
+                        <i class="fas fa-user-graduate"></i>
+
+                        Élèves
+
+                    </a>
+
+                </li>
+
+                <li class="active">
+
+                    <a href="teachers.html">
+
+                        <i class="fas fa-chalkboard-teacher"></i>
+
+                        Professeurs
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="cycles.html">
+
+                        <i class="fas fa-layer-group"></i>
+
+                        Cycles
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="classes.html">
+
+                        <i class="fas fa-school"></i>
+
+                        Classes
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="subjects.html">
+
+                        <i class="fas fa-book"></i>
+
+                        Matières
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="grades.html">
+
+                        <i class="fas fa-clipboard-list"></i>
+
+                        Notes
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="attendances.html">
+
+                        <i class="fas fa-calendar-check"></i>
+
+                        Présences
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="payments.html">
+
+                        <i class="fas fa-money-bill-wave"></i>
+
+                        Paiements
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="reports.html">
+
+                        <i class="fas fa-chart-pie"></i>
+
+                        Rapports
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="settings.html">
+
+                        <i class="fas fa-cog"></i>
+
+                        Paramètres
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div>
+
+                <h1>Gestion des Professeurs</h1>
+
+                <p>Liste de tous les professeurs</p>
+
+            </div>
+
+            <div class="user-info">
+
+                <span>Admin</span>
+
+                <i class="fas fa-user-circle"></i>
+
+            </div>
+
+        </header>
+
+        <!-- Breadcrumb -->
+
+        <div class="breadcrumb">
+
+            <a href="../dashboard.html">
+
+                Dashboard
+
+            </a>
+
+            /
+
+            <span>
+
+                Professeurs
+
+            </span>
+
+        </div>
+
+        <!-- Page Header -->
+
+        <section class="page-header">
+
+            <div>
+
+                <h2>Professeurs</h2>
+
+                <p>Gestion des enseignants de l'établissement</p>
+
+            </div>
+
+            <a href="add-teacher.html"
+               class="btn-add">
+
+                <i class="fas fa-plus"></i>
+
+                Ajouter un Professeur
+
+            </a>
+
+        </section>
+
+        <!-- ================= TABLE CARD ================= -->
+
+<section class="table-card">
+
+    <div class="table-header">
+
+        <!-- Search -->
+
+        <input type="text"
+               class="search-box"
+               placeholder="Rechercher un professeur...">
+
+        <!-- Filters -->
+
+        <div class="filters">
+
+            <select>
+
+                <option>Toutes les matières</option>
+
+                <option>Mathématiques</option>
+
+                <option>Français</option>
+
+                <option>Créole</option>
+
+                <option>Anglais</option>
+
+                <option>Espagnol</option>
+
+                <option>Physique</option>
+
+                <option>SVT</option>
+
+                <option>Informatique</option>
+
+                <option>Histoire</option>
+
+                <option>Géographie</option>
+
+                <option>Éducation Civique</option>
+
+            </select>
+
+            <select>
+
+                <option>Tous les cycles</option>
+
+                <option>Préscolaire</option>
+
+                <option>Fondamentale I</option>
+
+                <option>Fondamentale II</option>
+
+                <option>Fondamentale III</option>
+
+                <option>Secondaire</option>
+
+            </select>
+
+            <select>
+
+                <option>Tous les statuts</option>
+
+                <option>Actif</option>
+
+                <option>En congé</option>
+
+                <option>Suspendu</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- ================= TABLE ================= -->
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Photo</th>
+
+                    <th>ID</th>
+
+                    <th>Nom complet</th>
+
+                    <th>Sexe</th>
+
+                    <th>Matière</th>
+
+                    <th>Classe</th>
+
+                    <th>Téléphone</th>
+
+                    <th>Statut</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>
+
+                        <img src="../assets/images/avatar.png"
+                             class="student-photo"
+                             alt="Professeur">
+
+                    </td>
+
+                    <td>TCH001</td>
+
+                    <td>Jean Baptiste</td>
+
+                    <td>M</td>
+
+                    <td>Mathématiques</td>
+
+                    <td>NS II</td>
+
+                    <td>+509 3333-3333</td>
+
+                    <td>
+
+                        <span class="badge active">
+
+                            Actif
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="view">
+
+                            <i class="fas fa-eye"></i>
+
+                        </button>
+
+                        <button class="edit">
+
+                            <i class="fas fa-edit"></i>
+
+                        </button>
+
+                        <button class="delete">
+
+                            <i class="fas fa-trash"></i>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>
+
+                        <img src="../assets/images/avatar.png"
+                             class="student-photo"
+                             alt="Professeur">
+
+                    </td>
+
+                    <td>TCH002</td>
+
+                    <td>Marie Joseph</td>
+
+                    <td>F</td>
+
+                    <td>Français</td>
+
+                    <td>9ème AF</td>
+
+                    <td>+509 4444-4444</td>
+
+                    <td>
+
+                        <span class="badge active">
+
+                            Actif
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="view">
+
+                            <i class="fas fa-eye"></i>
+
+                        </button>
+
+                        <button class="edit">
+
+                            <i class="fas fa-edit"></i>
+
+                        </button>
+
+                        <button class="delete">
+
+                            <i class="fas fa-trash"></i>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>
+
+                        <img src="../assets/images/avatar.png"
+                             class="student-photo"
+                             alt="Professeur">
+
+                    </td>
+
+                    <td>TCH003</td>
+
+                    <td>David Louis</td>
+
+                    <td>M</td>
+
+                    <td>Informatique</td>
+
+                    <td>NS IV</td>
+
+                    <td>+509 5555-5555</td>
+
+                    <td>
+
+                        <span class="badge leave">
+
+                            En congé
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="view">
+
+                            <i class="fas fa-eye"></i>
+
+                        </button>
+
+                        <button class="edit">
+
+                            <i class="fas fa-edit"></i>
+
+                        </button>
+
+                        <button class="delete">
+
+                            <i class="fas fa-trash"></i>
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+    </main>
+
+</div>
+
+<!-- ================= JS ================= -->
+
+<script src="../assets/js/app.js"></script>
+
+<script src="../assets/js/teacher.js"></script>
+
+</body>
+
+</html>
